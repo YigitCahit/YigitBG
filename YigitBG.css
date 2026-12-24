@@ -25,6 +25,18 @@ body::before {
 	--background-base-lower: none;
 }
 
+#custom-bd-bg-video {
+	position: fixed !important;
+	inset: 0 !important;
+	width: 100vw !important;
+	height: 100vh !important;
+	object-fit: var(--backgroundvideo-fit, cover) !important;
+	object-position: var(--backgroundvideo-position, center center) !important;
+	z-index: -2 !important;
+	pointer-events: none !important;
+	filter: blur(calc(var(--backgroundblur, 0) * 1px)) !important;
+}
+
 #app-mount {
 	background: rgba(0, 0, 0, var(--backgroundopacity, 0.5)) !important;
 }
